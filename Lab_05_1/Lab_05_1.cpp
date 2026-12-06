@@ -11,7 +11,7 @@
 using namespace std;
 
 // Прототип допоміжної функції h(x, y)
-double h(const double x, const double y);
+#include "Functions.h"
 
 int main()
 {
@@ -41,8 +41,3 @@ int main()
     return 0;
 }
 
-// Визначення допоміжної функції h(x, y)
-double h(const double x, const double y)
-{
-    return (x * x + sin(x * y) + y * y) / (1.0 + x * x + y * y);
-}
